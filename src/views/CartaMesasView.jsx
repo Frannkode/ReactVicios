@@ -1,6 +1,6 @@
 import { PRODUCTOS, VISIBLE_CATEGORIES } from '../data/products';
 
-const TITULOS = { Hamburguesas: '🍔 Burgas', Fritas: '🍟 Papas', Panchos: '🌭 Panchos' };
+const TITULOS = { Hamburguesas: '🍔 Burgas', Fritas: '🍟 Papas', Panchos: '🌭 Panchos', Bebidas: '🥤 Bebidas' };
 const fmt = n => '$' + n.toLocaleString('es-AR');
 
 // Carta para mesas del local: solo lectura, sin carrito.

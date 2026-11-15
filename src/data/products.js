@@ -8,6 +8,12 @@ import papasImg from '../assets/img/papas.jpg';
 import papasGrandesImg from '../assets/img/papasgrandes.jpg';
 import crispyImg from '../assets/img/crispy.jpg';
 import panchoImg from '../assets/img/13ca3035-9748-43c2-91ff-98f9b6b82522.jpg';
+import sieteUpImg from '../assets/img/bebidas/7up-lata-354.jpeg';
+import cocaImg from '../assets/img/bebidas/coca-cola-retornable.jpeg';
+import pilsenImg from '../assets/img/bebidas/santafe-pilsen-1l.jpeg';
+import bajoceroImg from '../assets/img/bebidas/bajocero-1l.jpeg';
+import vidaPeraImg from '../assets/img/bebidas/vida-pera.jpeg';
+import vidaPomeloImg from '../assets/img/bebidas/vida-pomelo.jpeg';
 
 export const PRODUCTOS = [
   {
@@ -135,7 +141,61 @@ export const PRODUCTOS = [
     precio: 5600,
     imagen: panchoImg,
     agotado: false
+  },
+  {
+    id: 18,
+    categoria: "Bebidas",
+    nombre: "7Up lata",
+    descripcion: "Lata 354 ml",
+    precio: 1300,
+    imagen: sieteUpImg,
+    agotado: false
+  },
+  {
+    id: 19,
+    categoria: "Bebidas",
+    nombre: "Agua saborizada Pera",
+    descripcion: "Vida by Baggio, sabor pera",
+    precio: 1300,
+    imagen: vidaPeraImg,
+    agotado: false
+  },
+  {
+    id: 20,
+    categoria: "Bebidas",
+    nombre: "Agua saborizada Pomelo",
+    descripcion: "Vida by Baggio, sabor pomelo",
+    precio: 1300,
+    imagen: vidaPomeloImg,
+    agotado: false
+  },
+  {
+    id: 21,
+    categoria: "Bebidas",
+    nombre: "Coca-Cola",
+    descripcion: "Sabor original, retornable",
+    precio: 4200,
+    imagen: cocaImg,
+    agotado: false
+  },
+  {
+    id: 22,
+    categoria: "Bebidas",
+    nombre: "Santa Fe Pilsen",
+    descripcion: "Cerveza 1 litro",
+    precio: 4500,
+    imagen: pilsenImg,
+    agotado: false
+  },
+  {
+    id: 23,
+    categoria: "Bebidas",
+    nombre: "Bajo Cero",
+    descripcion: "Cerveza Quilmes 1 litro",
+    precio: 3500,
+    imagen: bajoceroImg,
+    agotado: false
   }
 ];
 
-export const VISIBLE_CATEGORIES = ['Hamburguesas', 'Fritas', 'Panchos', 'Extras'];
+export const VISIBLE_CATEGORIES = ['Hamburguesas', 'Fritas', 'Panchos', 'Bebidas', 'Extras'];
