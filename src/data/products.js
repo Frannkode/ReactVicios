@@ -2,7 +2,6 @@ import viciosEspecialImg from '../assets/img/viciosespecial.jpg';
 import megaViciosImg from '../assets/img/megavicios.jpg';
 import decampoImg from '../assets/img/decampo.jpg';
 import viciosComunImg from '../assets/img/vicioscomun.jpg';
-import edicionEspecialImg from '../assets/img/edicionespecial.jpeg';
 import sandwicheImg from '../assets/img/sandwiche.jpg';
 import superViciosImg from '../assets/img/supervicios.jpg';
 import papasImg from '../assets/img/papas.jpg';
@@ -75,15 +74,6 @@ export const PRODUCTOS = [
     agotado: false
   },
   {
-    id: 17,
-    categoria: "Hamburguesas",
-    nombre: "Edición Especial 💣",
-    descripcion: "Carne 120gr, cheddar, panceta, cebolla y queso roquefort, huevo, salsa de la casa",
-    precio: 8000,
-    imagen: edicionEspecialImg,
-    agotado: false
-  },
-  {
     id: 8,
     categoria: "Sandwiches",
     nombre: "Sandwiche de Milanesa",
@@ -104,9 +94,9 @@ export const PRODUCTOS = [
   {
     id: 10,
     categoria: "Fritas",
-    nombre: "Papafritas",
-    descripcion: "Papas fritas",
-    precio: 5500,
+    nombre: "Papas Chicas",
+    descripcion: "Papas fritas chicas",
+    precio: 6000,
     imagen: papasImg,
     agotado: false
   },
