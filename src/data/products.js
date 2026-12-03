@@ -1,9 +1,10 @@
+import especialImg from '../assets/img/especial.jpeg';
 import viciosEspecialImg from '../assets/img/viciosespecial.jpg';
-import megaViciosImg from '../assets/img/megavicios.jpg';
+import megaViciosImg from '../assets/img/megavicios.jpeg';
 import decampoImg from '../assets/img/decampo.jpg';
 import viciosComunImg from '../assets/img/vicioscomun.jpg';
 import sandwicheImg from '../assets/img/sandwiche.jpg';
-import superViciosImg from '../assets/img/supervicios.jpg';
+import superViciosImg from '../assets/img/supervicios.jpeg';
 import papasImg from '../assets/img/papas.jpg';
 import papasGrandesImg from '../assets/img/papasgrandes.jpg';
 import crispyImg from '../assets/img/crispy.jpg';
@@ -22,7 +23,7 @@ export const PRODUCTOS = [
     nombre: "ESPECIAL",
     descripcion: "Pan de papa, carne, queso, lechuga, tomate, mayonesa",
     precio: 6000,
-    imagen: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=500&auto=format&fit=crop",
+    imagen: especialImg,
     agotado: false
   },
   {
