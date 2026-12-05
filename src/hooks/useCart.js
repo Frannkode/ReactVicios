@@ -50,7 +50,7 @@ export const useCart = (triggerPopup) => {
 
   const subtotal = carrito.reduce((acc, item) => acc + ((item.precio || 0) * item.cantidad), 0);
   const totalItems = carrito.reduce((acc, item) => acc + item.cantidad, 0);
-  const SHIPPING = 600;
+  const SHIPPING = 1000;
 
   return {
     carrito,
